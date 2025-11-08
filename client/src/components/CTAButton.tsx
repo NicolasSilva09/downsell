@@ -26,7 +26,7 @@ export default function CTAButton({ onClick }: CTAButtonProps) {
     >
       <span className="relative z-10 flex items-center justify-center gap-2">
         <span className="text-xl">💪</span>
-        QUERO O PACK POR R$5,00
+        QUERO O PACK ESSENCIAL POR R$4,99
       </span>
       
       <style>{`
