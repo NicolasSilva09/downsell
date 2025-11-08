@@ -1,5 +1,4 @@
 import fitnessImage from '@assets/generated_images/Dynamic_fitness_deadlift_action_7e788b00.png';
-import { AlertCircle } from 'lucide-react';
 
 export default function HeroSection() {
   return (
@@ -14,14 +13,6 @@ export default function HeroSection() {
           alt="Atleta realizando treino de levantamento terra com técnica perfeita"
           className="w-full h-full object-cover"
         />
-        <div className="absolute top-6 left-6 right-6 z-20">
-          <div className="flex items-start gap-2 text-destructive">
-            <AlertCircle className="w-5 h-5 mt-0.5 flex-shrink-0" />
-            <h1 className="text-2xl lg:text-3xl font-bold leading-tight">
-              ÚLTIMA OPORTUNIDADE
-            </h1>
-          </div>
-        </div>
       </div>
       
       <div className="space-y-4">

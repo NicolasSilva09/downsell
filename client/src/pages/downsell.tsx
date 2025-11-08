@@ -1,5 +1,6 @@
 import { useLocation } from 'wouter';
 import CountdownTimer from '@/components/CountdownTimer';
+import UrgencyHeadline from '@/components/UrgencyHeadline';
 import HeroSection from '@/components/HeroSection';
 import PricingSection from '@/components/PricingSection';
 import BenefitsGrid from '@/components/BenefitsGrid';
@@ -27,6 +28,8 @@ export default function DownsellPage() {
         <div className="max-w-2xl mx-auto">
           <CountdownTimer />
         </div>
+
+        <UrgencyHeadline />
 
         <HeroSection />
 
