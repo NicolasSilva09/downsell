@@ -14,26 +14,27 @@ export default function HeroSection() {
           alt="Atleta realizando treino de levantamento terra com técnica perfeita"
           className="w-full h-full object-cover"
         />
+        <div className="absolute top-6 left-6 right-6 z-20">
+          <div className="flex items-start gap-2 text-destructive">
+            <AlertCircle className="w-5 h-5 mt-0.5 flex-shrink-0" />
+            <h1 className="text-2xl lg:text-3xl font-bold leading-tight">
+              ÚLTIMA OPORTUNIDADE
+            </h1>
+          </div>
+        </div>
       </div>
       
-      <div className="space-y-6">
-        <div className="flex items-start gap-3 text-destructive">
-          <AlertCircle className="w-6 h-6 mt-1 flex-shrink-0" />
-          <h1 className="text-3xl lg:text-4xl font-bold leading-tight">
-            ÚLTIMA OPORTUNIDADE — NÃO PERCA ESSA CHANCE!
-          </h1>
-        </div>
-        
-        <p className="text-lg text-muted-foreground leading-relaxed">
-          Você recusou o Pack completo, mas ainda pode garantir a versão essencial com os principais vídeos e correções que já vão transformar seus treinos.
+      <div className="space-y-4">
+        <p className="text-base text-muted-foreground">
+          Garanta a versão essencial com os principais vídeos e correções.
         </p>
 
-        <div className="pt-4">
-          <h2 className="text-2xl font-bold text-primary mb-3">
-            Pack de Execuções Perfeitas — Versão Essencial
+        <div>
+          <h2 className="text-xl font-bold text-primary mb-2">
+            Pack de Execuções Perfeitas
           </h2>
-          <p className="text-base text-foreground">
-            Aprenda a treinar do jeito certo, mesmo sem investir muito. Domine os movimentos mais importantes, evite erros e veja resultados mais rápidos e seguros.
+          <p className="text-sm text-foreground">
+            Aprenda a treinar do jeito certo. Domine os movimentos e evite erros.
           </p>
         </div>
       </div>

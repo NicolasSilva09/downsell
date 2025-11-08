@@ -12,7 +12,7 @@ export default function CTAButton({ onClick }: CTAButtonProps) {
       onClick={onClick}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="w-full max-w-2xl mx-auto py-6 px-8 rounded-md text-xl font-black uppercase tracking-wide text-white relative overflow-hidden group transition-all duration-300"
+      className="w-full max-w-2xl mx-auto py-5 px-6 rounded-md text-lg font-black uppercase tracking-wide text-white relative overflow-hidden group transition-all duration-300"
       style={{
         background: 'linear-gradient(135deg, #FF6B35 0%, #FFB347 50%, #FF6B35 100%)',
         backgroundSize: '200% 100%',
@@ -24,9 +24,9 @@ export default function CTAButton({ onClick }: CTAButtonProps) {
       }}
       data-testid="button-cta-primary"
     >
-      <span className="relative z-10 flex items-center justify-center gap-3">
-        <span className="text-2xl">💪</span>
-        QUERO O PACK ESSENCIAL POR R$5,00
+      <span className="relative z-10 flex items-center justify-center gap-2">
+        <span className="text-xl">💪</span>
+        QUERO O PACK POR R$5,00
       </span>
       
       <style>{`
