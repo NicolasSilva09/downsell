@@ -7,9 +7,16 @@ interface CTAButtonProps {
 export default function CTAButton({ onClick }: CTAButtonProps) {
   const [isHovered, setIsHovered] = useState(false);
 
+  const handleClick = () => {
+    if (onClick) {
+      onClick();
+    }
+    window.location.href = 'https://www.ggcheckout.com/checkout/v2/URPbFbTC4XIyAVOMEe44';
+  };
+
   return (
     <button
-      onClick={onClick}
+      onClick={handleClick}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className="w-full max-w-2xl mx-auto py-5 px-6 rounded-md text-lg font-black uppercase tracking-wide text-white relative overflow-hidden group transition-all duration-300"

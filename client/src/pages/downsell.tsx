@@ -12,8 +12,7 @@ export default function DownsellPage() {
   const [, setLocation] = useLocation();
 
   const handleCheckout = () => {
-    console.log('Redirecting to Stripe checkout...');
-    alert('Redirecionando para o checkout seguro...');
+    console.log('Redirecting to checkout...');
   };
 
   const handleDecline = () => {
